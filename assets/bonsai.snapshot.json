@@ -1,0 +1,386 @@
+{
+  "schema": 3,
+  "login": "arabellastrange",
+  "account_id": 22718292,
+  "range": {
+    "from": "2016-01-01",
+    "to": "2026-11-29"
+  },
+  "observed_on": "2026-11-29",
+  "collected_with": "gitbonsai 0.6.4",
+  "language_colors": {
+    "Agda": "#315665",
+    "C": "#555555",
+    "CSS": "#663399",
+    "HTML": "#e34c26",
+    "Haskell": "#5e5086",
+    "Java": "#b07219",
+    "JavaScript": "#f1e05a",
+    "Python": "#3572a5",
+    "TypeScript": "#3178c6"
+  },
+  "days": [
+    {
+      "date": "2016-10-08",
+      "total": 6,
+      "by_language": {
+        "C": 4,
+        "Java": 1
+      }
+    },
+    {
+      "date": "2016-10-09",
+      "total": 4,
+      "by_language": {
+        "C": 1,
+        "Java": 3
+      }
+    },
+    {
+      "date": "2016-10-10",
+      "total": 2,
+      "by_language": {
+        "C": 2
+      }
+    },
+    {
+      "date": "2016-10-13",
+      "total": 17,
+      "by_language": {
+        "Java": 17
+      }
+    },
+    {
+      "date": "2016-10-20",
+      "total": 6,
+      "by_language": {
+        "C": 3,
+        "Java": 3
+      }
+    },
+    {
+      "date": "2016-10-27",
+      "total": 11,
+      "by_language": {
+        "C": 8,
+        "Java": 3
+      }
+    },
+    {
+      "date": "2016-10-28",
+      "total": 1,
+      "by_language": {
+        "Java": 1
+      }
+    },
+    {
+      "date": "2016-11-05",
+      "total": 4,
+      "by_language": {
+        "Python": 4
+      }
+    },
+    {
+      "date": "2016-11-06",
+      "total": 46,
+      "by_language": {
+        "Python": 46
+      }
+    },
+    {
+      "date": "2016-11-11",
+      "total": 3,
+      "by_language": {
+        "C": 3
+      }
+    },
+    {
+      "date": "2016-11-13",
+      "total": 1,
+      "by_language": {
+        "C": 1
+      }
+    },
+    {
+      "date": "2016-11-15",
+      "total": 3,
+      "by_language": {
+        "C": 3
+      }
+    },
+    {
+      "date": "2016-11-18",
+      "total": 9,
+      "by_language": {
+        "C": 1,
+        "Java": 4
+      }
+    },
+    {
+      "date": "2016-11-19",
+      "total": 2,
+      "by_language": {
+        "C": 1
+      }
+    },
+    {
+      "date": "2016-11-21",
+      "total": 1,
+      "by_language": {
+        "C": 1
+      }
+    },
+    {
+      "date": "2016-11-24",
+      "total": 2,
+      "by_language": {
+        "C": 2
+      }
+    },
+    {
+      "date": "2016-11-27",
+      "total": 3,
+      "by_language": {
+        "C": 3
+      }
+    },
+    {
+      "date": "2016-11-28",
+      "total": 3,
+      "by_language": {
+        "Java": 3
+      }
+    },
+    {
+      "date": "2016-12-03",
+      "total": 1,
+      "by_language": {
+        "C": 1
+      }
+    },
+    {
+      "date": "2016-12-04",
+      "total": 2,
+      "by_language": {
+        "C": 2
+      }
+    },
+    {
+      "date": "2017-01-12",
+      "total": 3,
+      "by_language": {
+        "Java": 3
+      }
+    },
+    {
+      "date": "2017-03-22",
+      "total": 3,
+      "by_language": {
+        "Haskell": 3
+      }
+    },
+    {
+      "date": "2017-04-24",
+      "total": 9,
+      "by_language": {
+        "C": 6,
+        "Haskell": 1,
+        "Java": 2
+      }
+    },
+    {
+      "date": "2017-05-12",
+      "total": 1,
+      "by_language": {
+        "C": 1
+      }
+    },
+    {
+      "date": "2017-09-15",
+      "total": 3,
+      "by_language": {}
+    },
+    {
+      "date": "2020-09-05",
+      "total": 16,
+      "by_language": {
+        "Agda": 1,
+        "CSS": 2,
+        "HTML": 1,
+        "Java": 10,
+        "Python": 1
+      }
+    },
+    {
+      "date": "2021-03-23",
+      "total": 1,
+      "by_language": {
+        "TypeScript": 1
+      }
+    },
+    {
+      "date": "2021-03-29",
+      "total": 1,
+      "by_language": {
+        "TypeScript": 1
+      }
+    },
+    {
+      "date": "2021-09-12",
+      "total": 1,
+      "by_language": {
+        "Python": 1
+      }
+    },
+    {
+      "date": "2021-11-11",
+      "total": 2,
+      "by_language": {
+        "Java": 2
+      }
+    },
+    {
+      "date": "2021-11-21",
+      "total": 1,
+      "by_language": {
+        "Java": 1
+      }
+    },
+    {
+      "date": "2022-02-02",
+      "total": 1,
+      "by_language": {
+        "Java": 1
+      }
+    },
+    {
+      "date": "2022-04-14",
+      "total": 1,
+      "by_language": {
+        "Python": 1
+      }
+    },
+    {
+      "date": "2022-10-27",
+      "total": 1,
+      "by_language": {
+        "Java": 1
+      }
+    },
+    {
+      "date": "2023-01-04",
+      "total": 1,
+      "by_language": {
+        "JavaScript": 1
+      }
+    },
+    {
+      "date": "2023-01-10",
+      "total": 1,
+      "by_language": {
+        "JavaScript": 1
+      }
+    },
+    {
+      "date": "2023-01-16",
+      "total": 2,
+      "by_language": {
+        "JavaScript": 2
+      }
+    },
+    {
+      "date": "2023-02-24",
+      "total": 1,
+      "by_language": {
+        "Java": 1
+      }
+    },
+    {
+      "date": "2024-05-07",
+      "total": 1,
+      "by_language": {
+        "Python": 1
+      }
+    },
+    {
+      "date": "2024-07-26",
+      "total": 1,
+      "by_language": {
+        "Java": 1
+      }
+    },
+    {
+      "date": "2025-06-09",
+      "total": 1,
+      "by_language": {
+        "Python": 1
+      }
+    },
+    {
+      "date": "2025-07-11",
+      "total": 2,
+      "by_language": {
+        "CSS": 2
+      }
+    },
+    {
+      "date": "2026-11-10",
+      "total": 2,
+      "by_language": {
+        "CSS": 2
+      }
+    },
+    {
+      "date": "2026-11-12",
+      "total": 2,
+      "by_language": {
+        "CSS": 2
+      }
+    },
+    {
+      "date": "2026-11-16",
+      "total": 1,
+      "by_language": {
+        "CSS": 1
+      }
+    },
+    {
+      "date": "2026-11-18",
+      "total": 2,
+      "by_language": {
+        "CSS": 2
+      }
+    },
+    {
+      "date": "2026-11-24",
+      "total": 3,
+      "by_language": {
+        "CSS": 3
+      }
+    },
+    {
+      "date": "2026-11-27",
+      "total": 2,
+      "by_language": {
+        "CSS": 2
+      }
+    }
+  ],
+  "truncated_windows": [],
+  "achievements": {
+    "pull-shark": 1,
+    "quickdraw": 1,
+    "yolo": 1
+  },
+  "achievement_dates": {
+    "pull-shark": [
+      "2023-01-04"
+    ],
+    "quickdraw": [
+      "2023-01-16"
+    ],
+    "yolo": [
+      "2023-01-10"
+    ]
+  }
+}
