@@ -1,4 +1,9 @@
 ## Hi there 👋
+Software Engineer & UX Researcher | PhD Candidate
+
+Experienced designer, developer, and user researcher. Currently wrapping up my PhD in Human-Computer Interaction focusing on designing and developing LLM-based search tools with user trust and needs in mind. My work spans the full product lifecycle: from conducting deep user research and framing product requirements to designing and developing human-centered interfaces. 
+
+ 📫 Connect with me over at [LinkedIn](https://www.linkedin.com/in/chadha-degachi/)!
 
 <!--
 **arabellastrange/arabellastrange** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
