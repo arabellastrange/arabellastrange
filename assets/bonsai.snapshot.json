@@ -4,9 +4,9 @@
   "account_id": 22718292,
   "range": {
     "from": "2016-01-01",
-    "to": "2026-11-29"
+    "to": "2026-12-06"
   },
-  "observed_on": "2026-11-29",
+  "observed_on": "2026-12-06",
   "collected_with": "gitbonsai 0.6.4",
   "language_colors": {
     "Agda": "#315665",
@@ -364,6 +364,13 @@
       "by_language": {
         "CSS": 2
       }
+    },
+    {
+      "date": "2026-11-30",
+      "total": 6,
+      "by_language": {
+        "CSS": 1
+      }
     }
   ],
   "truncated_windows": [],
@@ -372,6 +379,22 @@
     "quickdraw": 1,
     "yolo": 1
   },
+  "archived_repos": [
+    "twoSevenThird",
+    "twosevenFirst",
+    "twoTenMarch",
+    "twotenFirst",
+    "twoSevenSecond",
+    "twosevenFourth",
+    "twoSevenJan",
+    "twoSevenApril",
+    "TwoSevenFifth",
+    "twoTwelveFourth",
+    "twoTenThird",
+    "TwoNineOne",
+    "twoTenSecond",
+    "twoSevenSixth"
+  ],
   "achievement_dates": {
     "pull-shark": [
       "2023-01-04"
@@ -382,5 +405,21 @@
     "yolo": [
       "2023-01-10"
     ]
+  },
+  "archived_dates": {
+    "TwoNineOne": "2026-11-30",
+    "TwoSevenFifth": "2026-11-30",
+    "twoSevenApril": "2026-11-30",
+    "twoSevenJan": "2026-11-30",
+    "twoSevenSecond": "2026-11-30",
+    "twoSevenSixth": "2026-11-30",
+    "twoSevenThird": "2026-11-30",
+    "twoTenMarch": "2026-11-30",
+    "twoTenSecond": "2026-11-30",
+    "twoTenThird": "2026-11-30",
+    "twoTwelveFourth": "2026-11-30",
+    "twosevenFirst": "2026-11-30",
+    "twosevenFourth": "2026-11-30",
+    "twotenFirst": "2026-11-30"
   }
 }
